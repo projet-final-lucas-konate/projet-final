@@ -39,3 +39,5 @@ echo "$REQUESTS" | awk '{print $1}' | sort | uniq -c | sort -rn | head -1
 # Affiche la page la plus demandée
 echo "Page la plus demandée :"
 echo "$REQUESTS" | awk -F'"' '{print $2}' | awk '{print $2}' | sort | uniq -c | sort -rn | head -1
+echo "-----------------------------"
+echo "Fin des statistiques."
