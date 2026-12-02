@@ -6,3 +6,4 @@ COPY site/ /var/www/html/
 
 # Le serveur web utilise le port 80
 EXPOSE 80
+
