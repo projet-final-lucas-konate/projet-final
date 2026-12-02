@@ -19,7 +19,7 @@ fi
 docker rm -f site 2>/dev/null || true
 
 # Lance le nouveau conteneur
-if ! docker run -d --name site -p 8081:80 projet-final; then
+if ! docker run -d --restart unless-stopped --name site -p 8081:80 projet-final; then
     echo "Échec du lancement du conteneur"
     exit 1
 fi
