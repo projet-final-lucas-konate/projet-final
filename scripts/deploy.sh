@@ -4,16 +4,25 @@
 set -e
 
 # Récupère les dernières modifications
-git pull origin main
+if ! git pull origin main; then
+    echo "Échec de la récupération des fichiers"
+    exit 1
+fi
 
 # Construit l'image Docker
-docker build -t projet-final .
+if ! docker build -t projet-final .; then
+    echo "Échec de la construction de l'image"
+    exit 1
+fi
 
 # Supprime l'ancien conteneur
 docker rm -f site 2>/dev/null || true
 
 # Lance le nouveau conteneur
-docker run -d --name site -p 8081:80 projet-final
+if ! docker run -d --name site -p 8081:80 projet-final; then
+    echo "Échec du lancement du conteneur"
+    exit 1
+fi
 
 # Vérifie que le site répond
 if curl -f http://localhost:8081 > /dev/null; then
