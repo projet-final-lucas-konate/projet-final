@@ -3,6 +3,9 @@
 # Définit le nom du conteneur
 CONTAINER=${1:-site}
 
+# Affiche le conteneur analysé
+echo "Statistiques du conteneur : $CONTAINER"
+
 # Vérifie que le conteneur existe
 if ! docker inspect "$CONTAINER" > /dev/null 2>&1; then
     echo "Erreur : le conteneur $CONTAINER n'existe pas."
