@@ -1,4 +1,4 @@
-# PROSPORT — Projet final
+# PROSPORT — Actualités sportives
 
 ## 1. Présentation du projet
 
