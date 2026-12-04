@@ -147,10 +147,10 @@ projet-final/
 
 Le projet a été réalisé en groupe de deux.
 
-- **Lucas** : [compléter avec les tâches réellement réalisées].
-- **Coéquipier** : [compléter avec les tâches réellement réalisées].
+- **Lucas** : création du site web PROSPORT et configuration de Docker.
+- **Konate** : développement des scripts de déploiement et de statistiques, rédaction de la documentation et participation à la gestion des Pull Requests.
 
-Les modifications ont été réalisées sur des branches sépar
+Le travail a été organisé avec GitHub Issues, des branches dédiées et des Pull Requests. Chaque modification a été soumise à une revue de code avant son intégration dans la branche principale.
 
 ## Captures d'écran
 
