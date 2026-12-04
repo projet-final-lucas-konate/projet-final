@@ -1,4 +1,5 @@
-# PROSPORT — Portail sportif
+# PROSPORT — Actualités sportives
+PROSPORT est un portail dédié aux actualités sportives et aux différentes disciplines.
 
 ## 1. Présentation du projet
 
