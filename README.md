@@ -24,6 +24,19 @@ Avant de commencer, il faut disposer de :
 - Docker.
 - Un accès à Internet.
 
+### Installation des outils sur Ubuntu
+
+Mettre à jour les paquets :
+
+```bash
+sudo apt update
+sudo apt install git docker.io -y
+sudo systemctl enable --now docker
+git --version
+docker --version
+sudo systemctl status docker
+```
+
 ## 4. Installation du projet
 
 ### Récupérer le dépôt
