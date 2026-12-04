@@ -1,4 +1,4 @@
-# PROSPORT — Projet final
+# PROSPORT — Portail sportif
 
 ## 1. Présentation du projet
 
